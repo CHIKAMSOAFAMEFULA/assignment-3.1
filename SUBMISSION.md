@@ -4,7 +4,10 @@ Assignment number: Assignment 3.1
 GitHub repository URL: https://github.com/CHIKAMSOAFAMEFULA/assignment-3.1.git
 Live preview URL: https://school-assignment-on-digihub.vercel.app/
 Compulsory platform: X https://x.com/Obed_Chikamso/status/2132456095461343572?a=lwtmrMBsKGUyVAv1Qwc&s=20
-Direct social post URL:
+Direct social post URL: https://lnkd.in/p/d_gY_AwV
+                        https://web.facebook.com/share/p/1EmPbbN4Pk/
+                        https://www.instagram.com/p/Dg7ipKHEZL6/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+                        https://vt.tiktok.com/ZSGDMG3wd/
 
 ## What I built
 I took the Greenfield Academy `index.html` from my Module 02 HTML work and styled it with an external `style.css`. I styled the background, headings, body text, lists, links, images, buttons and spacing. I added a "Student tech kit" section with three products (Laptop, Keyboard, Mouse), a featured product (Laptop) and a disabled button (Mouse). The page is responsive and has visible keyboard focus.
@@ -26,5 +29,5 @@ and made the cards look more organised.
 
 ## Evidence
 - Screenshots: `before/Screenshot before 1.png`,`before/Screenshot before 2.png`,`before/Screenshot before 3.png`| `after/screenshots 1.png`,`after/screenshots 2.png`,`after/screenshots 3.png`, `after/screenshots 4.png`,`after/screenshots 5.png`
-- Required exercise/game proof: CSS Diner completion screenshot (add `Screenshot css diner.pmg` `Screenshot css diner (2).png`)
+- Required exercise/game proof: CSS Diner completion screenshot (add `Screenshot css diner.png` `Screenshot css diner (2).png`)
 - Relevant report file: `ANSWERS.md`
