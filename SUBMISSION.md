@@ -1,7 +1,7 @@
 # CSS Assignment Submission
 Name: Okonkwo Obed Chikamso
 Assignment number: Assignment 3.1
-GitHub repository URL:
+GitHub repository URL: https://github.com/CHIKAMSOAFAMEFULA/assignment-3.1.git
 Live preview URL:
 Compulsory platform: X
 Direct social post URL:
