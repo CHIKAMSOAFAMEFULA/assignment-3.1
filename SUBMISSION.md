@@ -2,8 +2,8 @@
 Name: Okonkwo Obed Chikamso
 Assignment number: Assignment 3.1
 GitHub repository URL: https://github.com/CHIKAMSOAFAMEFULA/assignment-3.1.git
-Live preview URL:
-Compulsory platform: X
+Live preview URL: https://school-assignment-on-digihub.vercel.app/
+Compulsory platform: X https://x.com/Obed_Chikamso/status/2132456095461343572?a=lwtmrMBsKGUyVAv1Qwc&s=20
 Direct social post URL:
 
 ## What I built
